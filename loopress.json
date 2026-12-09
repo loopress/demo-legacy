@@ -5,5 +5,11 @@
     "code-snippets": "4.2.0",
     "contact-form-7": "6.2.6",
     "elementor": "4.4.3"
+  },
+  "themes": {
+    "hello-elementor": "3.5.2",
+    "twentytwentyfive": "1.5",
+    "twentytwentyfour": "1.6",
+    "twentytwentythree": "1.7"
   }
 }
