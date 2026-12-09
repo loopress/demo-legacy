@@ -175,6 +175,8 @@ PHP],
 // The examples Code Snippets ships with went first.
 global $wpdb;
 $wpdb->query("DELETE FROM {$wpdb->prefix}snippets");
+// Back to id 1, so a rebuilt site gets the same snippet ids as the one this repo was pulled from.
+$wpdb->query("ALTER TABLE {$wpdb->prefix}snippets AUTO_INCREMENT = 1");
 wp_set_current_user(1);
 foreach ($snippets as [$name, $desc, $scope, $code]) {
 	$request = new WP_REST_Request('POST', '/code-snippets/v1/snippets');

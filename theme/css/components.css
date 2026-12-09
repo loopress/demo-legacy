@@ -199,3 +199,8 @@
   font-size: var(--wp--preset--font-size--small);
   text-align: center;
 }
+
+/* Grid children may shrink below their content (the rates table), so nothing overflows on a phone. */
+.h-intro > *, .h-split > *, .h-story > *, .h-carte > *, .h-contact > *, .h-rooms > * { min-width: 0; }
+.h-rates thead th + th { width: 5.5rem; }
+.h-legal p { max-width: var(--h-measure); }
