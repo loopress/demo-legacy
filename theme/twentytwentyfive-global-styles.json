@@ -1,0 +1,229 @@
+{
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "color": "#F6F3EC",
+          "name": "Paper",
+          "slug": "base"
+        },
+        {
+          "color": "#1E2A2F",
+          "name": "Lake at dusk",
+          "slug": "contrast"
+        },
+        {
+          "color": "#9E4329",
+          "name": "Vosges sandstone",
+          "slug": "accent-1"
+        },
+        {
+          "color": "#2F4A3C",
+          "name": "Fir",
+          "slug": "accent-2"
+        },
+        {
+          "color": "#E3E8E4",
+          "name": "Mist",
+          "slug": "accent-3"
+        },
+        {
+          "color": "#56635C",
+          "name": "Moss",
+          "slug": "accent-4"
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "name": "Literata",
+          "slug": "literata",
+          "fontFamily": "Literata, Georgia, serif",
+          "fontFace": [
+            {
+              "fontFamily": "Literata",
+              "fontStyle": "normal",
+              "fontWeight": "300",
+              "src": [
+                "file:./assets/fonts/literata/Literata72pt-Light.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Literata",
+              "fontStyle": "italic",
+              "fontWeight": "300",
+              "src": [
+                "file:./assets/fonts/literata/Literata72pt-LightItalic.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Literata",
+              "fontStyle": "normal",
+              "fontWeight": "400",
+              "src": [
+                "file:./assets/fonts/literata/Literata72pt-Regular.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Literata",
+              "fontStyle": "italic",
+              "fontWeight": "400",
+              "src": [
+                "file:./assets/fonts/literata/Literata72pt-RegularItalic.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Literata",
+              "fontStyle": "normal",
+              "fontWeight": "600",
+              "src": [
+                "file:./assets/fonts/literata/Literata72pt-SemiBold.woff2"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Fira Sans",
+          "slug": "fira-sans",
+          "fontFamily": "\"Fira Sans\", system-ui, sans-serif",
+          "fontFace": [
+            {
+              "fontFamily": "Fira Sans",
+              "fontStyle": "normal",
+              "fontWeight": "400",
+              "src": [
+                "file:./assets/fonts/fira-sans/FiraSans-Regular.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Fira Sans",
+              "fontStyle": "italic",
+              "fontWeight": "400",
+              "src": [
+                "file:./assets/fonts/fira-sans/FiraSans-Italic.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Fira Sans",
+              "fontStyle": "normal",
+              "fontWeight": "500",
+              "src": [
+                "file:./assets/fonts/fira-sans/FiraSans-Medium.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Fira Sans",
+              "fontStyle": "normal",
+              "fontWeight": "600",
+              "src": [
+                "file:./assets/fonts/fira-sans/FiraSans-SemiBold.woff2"
+              ]
+            }
+          ]
+        }
+      ],
+      "fontSizes": [
+        {
+          "name": "Small",
+          "slug": "small",
+          "size": "0.875rem"
+        },
+        {
+          "name": "Medium",
+          "slug": "medium",
+          "size": "clamp(1.0625rem, 0.4vw + 1rem, 1.1875rem)"
+        },
+        {
+          "name": "Large",
+          "slug": "large",
+          "size": "clamp(1.375rem, 1vw + 1.1rem, 1.75rem)"
+        },
+        {
+          "name": "Extra large",
+          "slug": "x-large",
+          "size": "clamp(1.875rem, 2.2vw + 1.3rem, 2.875rem)"
+        },
+        {
+          "name": "Display",
+          "slug": "xx-large",
+          "size": "clamp(2.375rem, 4vw + 1.3rem, 4.25rem)"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--base)",
+      "text": "var(--wp--preset--color--contrast)"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--fira-sans)",
+      "fontSize": "var(--wp--preset--font-size--medium)",
+      "lineHeight": "1.6"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--literata)",
+          "fontWeight": "300",
+          "lineHeight": "1.15",
+          "letterSpacing": "-0.01em"
+        },
+        "color": {
+          "text": "var(--wp--preset--color--accent-2)"
+        }
+      },
+      "h1": {
+        "typography": {
+          "fontSize": "var(--wp--preset--font-size--xx-large)"
+        }
+      },
+      "h2": {
+        "typography": {
+          "fontSize": "var(--wp--preset--font-size--x-large)"
+        }
+      },
+      "h3": {
+        "typography": {
+          "fontSize": "var(--wp--preset--font-size--large)",
+          "fontWeight": "400"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "var(--wp--preset--color--accent-1)"
+        },
+        "typography": {
+          "textDecoration": "underline"
+        },
+        ":hover": {
+          "color": {
+            "text": "var(--wp--preset--color--contrast)"
+          }
+        }
+      },
+      "button": {
+        "color": {
+          "background": "var(--wp--preset--color--accent-1)",
+          "text": "var(--wp--preset--color--base)"
+        },
+        "border": {
+          "radius": "2px"
+        },
+        "typography": {
+          "fontWeight": "500"
+        }
+      }
+    },
+    "spacing": {
+      "padding": {
+        "top": "0",
+        "bottom": "0",
+        "left": "0",
+        "right": "0"
+      },
+      "blockGap": "1.25rem"
+    }
+  }
+}

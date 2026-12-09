@@ -4,5 +4,5 @@
   "type": "php",
   "active": true,
   "location": "everywhere",
-  "description": "Shortcode [hm_hours], on the home and restaurant pages."
+  "description": "Shortcode [hm_hours], on the restaurant page and in the footer."
 }

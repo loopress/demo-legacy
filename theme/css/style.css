@@ -1,0 +1,5 @@
+/* Hostellerie Marchal. Colors, fonts and sizes come from Global Styles
+   (theme/twentytwentyfive-global-styles.json), used here through the variables WordPress generates. */
+@import "./layout.css";
+@import "./components.css";
+@import "./photos.css";
