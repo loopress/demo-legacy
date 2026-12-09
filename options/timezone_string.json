@@ -1,0 +1,7 @@
+{
+  "name": "timezone_string",
+  "value": "Europe/Paris",
+  "autoload": "on",
+  "revision": "2b858d7e90c6af315fc6ba8f68f998f703c482bf3850a7fd717b53ad6b3a78d8",
+  "readonly": false
+}

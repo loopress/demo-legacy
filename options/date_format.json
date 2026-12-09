@@ -1,0 +1,7 @@
+{
+  "name": "date_format",
+  "value": "j F Y",
+  "autoload": "on",
+  "revision": "7e8d160e7ef15ab3df64fcd43e88300aca51845ee82843b495a9834a557f53a9",
+  "readonly": false
+}

@@ -1,0 +1,7 @@
+{
+  "name": "show_on_front",
+  "value": "page",
+  "autoload": "on",
+  "revision": "e64da5dd4db7509fcbc899ed065517803b679b9c2a56d96cf8077cad8726d098",
+  "readonly": false
+}
