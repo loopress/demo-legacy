@@ -1,0 +1,30 @@
+{
+  "items": [
+    {
+      "children": [],
+      "classes": [],
+      "description": "",
+      "object": "page",
+      "objectSlug": "legal-notice",
+      "target": "",
+      "title": "",
+      "type": "post_type",
+      "url": null,
+      "xfn": ""
+    },
+    {
+      "children": [],
+      "classes": [],
+      "description": "",
+      "object": null,
+      "objectSlug": null,
+      "target": "",
+      "title": "Gérardmer tourist office",
+      "type": "custom",
+      "url": "https://www.gerardmer.net/",
+      "xfn": ""
+    }
+  ],
+  "name": "Footer",
+  "slug": "footer"
+}

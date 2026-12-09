@@ -1,4 +1,9 @@
 {
   "projectId": "wpbox",
-  "rootDir": "."
+  "rootDir": ".",
+  "plugins": {
+    "code-snippets": "4.2.0",
+    "contact-form-7": "6.2.6",
+    "elementor": "4.4.3"
+  }
 }

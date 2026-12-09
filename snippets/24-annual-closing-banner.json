@@ -1,0 +1,8 @@
+{
+  "id": 24,
+  "name": "Annual closing banner",
+  "type": "php",
+  "active": true,
+  "location": "frontend",
+  "description": "Remember to change the dates every year!!"
+}
