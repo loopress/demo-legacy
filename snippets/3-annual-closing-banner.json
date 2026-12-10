@@ -1,0 +1,8 @@
+{
+  "id": 3,
+  "name": "Annual closing banner",
+  "type": "php",
+  "active": true,
+  "location": "frontend",
+  "description": "Shown in October and November until the reopening, no dates to change by hand."
+}

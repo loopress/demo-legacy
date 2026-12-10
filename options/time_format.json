@@ -1,0 +1,7 @@
+{
+  "name": "time_format",
+  "value": "H:i",
+  "autoload": "on",
+  "revision": "7f5506a111145e9d8d3ac91f8b0a5c136cced035b0ce4b6918012872e7f65484",
+  "readonly": false
+}

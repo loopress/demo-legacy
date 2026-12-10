@@ -1,0 +1,7 @@
+{
+  "name": "default_comment_status",
+  "value": "closed",
+  "autoload": "on",
+  "revision": "926be7e8497fb469556d253c2fd63b2861bc5702f81e5abd98aeb7c72c6037f1",
+  "readonly": false
+}

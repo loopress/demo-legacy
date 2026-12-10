@@ -1,0 +1,78 @@
+:root {
+  --h-gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --h-wide: 80rem;
+  --h-measure: 36rem;
+  --h-rule: 1px solid color-mix(in srgb, var(--wp--preset--color--contrast) 18%, transparent);
+}
+
+body { text-rendering: optimizeLegibility; }
+
+.h-main { margin-block: 0; padding: 0; }
+:where(.h-main > .wp-block-post-content) > * { margin-block: 0; }
+
+.h-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+  max-width: var(--h-wide);
+  margin: 0 auto;
+  padding: 1.5rem var(--h-gutter);
+  border-bottom: var(--h-rule);
+}
+
+.h-header__brand {
+  font-family: var(--wp--preset--font-family--literata);
+  font-size: var(--wp--preset--font-size--large);
+  color: var(--wp--preset--color--accent-2);
+  text-decoration: none;
+}
+.h-header__brand span {
+  display: block;
+  font-family: var(--wp--preset--font-family--fira-sans);
+  font-size: var(--wp--preset--font-size--small);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--wp--preset--color--accent-4);
+}
+
+.h-header__nav { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 1.5rem; }
+.h-header__nav a { color: var(--wp--preset--color--contrast); text-decoration: none; font-weight: 500; }
+.h-header__nav a:hover { color: var(--wp--preset--color--accent-1); }
+.h-header__nav .h-header__book { color: var(--wp--preset--color--accent-1); border-bottom: 2px solid currentColor; }
+
+.h-footer {
+  margin-top: clamp(4rem, 8vw, 7rem);
+  background: var(--wp--preset--color--accent-2);
+  color: var(--wp--preset--color--accent-3);
+  font-size: var(--wp--preset--font-size--small);
+}
+.h-footer a { color: var(--wp--preset--color--base); }
+.h-footer__inner {
+  display: grid;
+  gap: 2rem;
+  max-width: var(--h-wide);
+  margin: 0 auto;
+  padding: 3rem var(--h-gutter);
+}
+.h-footer__inner p { margin: 0 0 0.75rem; }
+.h-footer__name {
+  font-family: var(--wp--preset--font-family--literata);
+  font-size: var(--wp--preset--font-size--large);
+  color: var(--wp--preset--color--base);
+}
+.h-footer__label { text-transform: uppercase; letter-spacing: 0.08em; color: var(--wp--preset--color--base); }
+.h-footer .hm-hours td { border-color: color-mix(in srgb, var(--wp--preset--color--accent-3) 25%, transparent); }
+
+@media (min-width: 48rem) {
+  .h-footer__inner { grid-template-columns: 1.2fr 1fr 1fr; }
+}
+
+/* Every container sizes its padding inside --h-wide, so the header, sections and footer line up. */
+.h-header, .h-footer__inner, .h-main section { box-sizing: border-box; }
+
+/* Space before the footer, unless the page ends on a tinted section. */
+.h-footer { margin-top: 0; }
+.h-main { padding-bottom: clamp(4rem, 8vw, 7rem); }
+.h-main:has(.h-story:last-child) { padding-bottom: 0; }

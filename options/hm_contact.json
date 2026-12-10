@@ -1,0 +1,11 @@
+{
+  "name": "hm_contact",
+  "value": {
+    "phone": "+33 3 29 60 41 18",
+    "email": "bonjour@hostellerie-marchal.fr",
+    "address": "18 chemin de la Rive, 88400 Gérardmer"
+  },
+  "autoload": "auto",
+  "revision": "c197e218c36d708f01313469657b59d5117b2fb65e84848aef32b5ec3f51be01",
+  "readonly": false
+}

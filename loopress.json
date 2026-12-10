@@ -1,0 +1,17 @@
+{
+  "$schema": "https://www.loopress.dev/schema/project-config.json",
+  "rootDir": ".",
+  "plugins": {
+    "code-snippets": "4.2.0",
+    "contact-form-7": "6.2.6",
+    "elementor": {
+      "version": "4.4.3",
+      "active": false
+    }
+  },
+  "themes": {
+    "hello-elementor": "3.5.2",
+    "twentytwentyfive": "1.5"
+  },
+  "activateChildTheme": true
+}

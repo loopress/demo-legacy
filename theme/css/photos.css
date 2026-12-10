@@ -1,0 +1,8 @@
+/* Photos are backgrounds so the bundler ships them with the child theme. Cropped on purpose:
+   the files in theme/img are already framed, background-position only fine-tunes. */
+.h-photo { background: var(--wp--preset--color--accent-3) center / cover no-repeat; min-height: 14rem; }
+.h-photo--lake { background-image: url("../img/lake.jpg"); background-position: 30% center; height: 100%; }
+.h-photo--room { background-image: url("../img/room.jpg"); height: 100%; }
+.h-photo--munster { background-image: url("../img/munster.jpg"); height: 100%; }
+.h-photo--tart { background-image: url("../img/tart.jpg"); }
+.h-photo--postcard { background-image: url("../img/postcard.jpg"); background-size: contain; background-color: transparent; }

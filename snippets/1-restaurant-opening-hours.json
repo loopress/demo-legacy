@@ -1,0 +1,8 @@
+{
+  "id": 1,
+  "name": "Restaurant opening hours",
+  "type": "php",
+  "active": true,
+  "location": "everywhere",
+  "description": "Shortcode [hm_hours], on the restaurant page and in the footer."
+}

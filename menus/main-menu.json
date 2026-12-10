@@ -1,0 +1,54 @@
+{
+  "items": [
+    {
+      "children": [],
+      "classes": [],
+      "description": "",
+      "object": "page",
+      "objectSlug": "home",
+      "target": "",
+      "title": "",
+      "type": "post_type",
+      "url": null,
+      "xfn": ""
+    },
+    {
+      "children": [],
+      "classes": [],
+      "description": "",
+      "object": "page",
+      "objectSlug": "rooms",
+      "target": "",
+      "title": "",
+      "type": "post_type",
+      "url": null,
+      "xfn": ""
+    },
+    {
+      "children": [],
+      "classes": [],
+      "description": "",
+      "object": "page",
+      "objectSlug": "restaurant",
+      "target": "",
+      "title": "",
+      "type": "post_type",
+      "url": null,
+      "xfn": ""
+    },
+    {
+      "children": [],
+      "classes": [],
+      "description": "",
+      "object": "page",
+      "objectSlug": "contact",
+      "target": "",
+      "title": "",
+      "type": "post_type",
+      "url": null,
+      "xfn": ""
+    }
+  ],
+  "name": "Main menu",
+  "slug": "main-menu"
+}

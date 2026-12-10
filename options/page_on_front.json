@@ -1,0 +1,10 @@
+{
+  "name": "page_on_front",
+  "value": "home",
+  "autoload": "on",
+  "revision": "de482821fab0027c5877cadd9ed68cb0f00df6078009206b6933f6938d63bdfd",
+  "readonly": false,
+  "refs": {
+    ".": "page"
+  }
+}
