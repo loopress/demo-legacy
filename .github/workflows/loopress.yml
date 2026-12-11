@@ -1,0 +1,40 @@
+name: Loopress
+
+# Pull requests, and main once merged: a branch push alone would run the same checks twice on a PR.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # A throwaway WordPress on the runner, with the Loopress CLI already configured for it.
+      - uses: loopress/setup-ci@main
+      # The "before": the site as the client built it in wp-admin, rebuilt with WP-CLI in the container.
+      - name: Rebuild the legacy site
+        run: |
+          CONTAINER=$(docker ps -qf name=wordpress | head -n1)
+          WP="docker exec $CONTAINER wp --allow-root" legacy/build.sh
+          # WP-CLI ran as root, Apache serves as www-data.
+          docker exec "$CONTAINER" chown -R www-data:www-data /var/www/html/wp-content
+          # The takeover fails while Elementor is active (README, Limits).
+          docker exec "$CONTAINER" wp plugin deactivate elementor --allow-root
+      # Taking over the plugins installed by hand needs a few runs (README, Limits): retry until synced.
+      - name: Take over the plugins
+        run: |
+          for attempt in 1 2 3 4; do
+            lps plugin push --force --yes 2>&1 | tee "$RUNNER_TEMP/plugin-push.log" || true
+            grep -q "Plugins synced." "$RUNNER_TEMP/plugin-push.log" && exit 0
+          done
+          exit 1
+      # The child theme needs a block theme as its parent.
+      - run: lps theme activate twentytwentyfive --yes
+      # Takes over the Elementor pages and the snippets typed in wp-admin, on purpose.
+      - run: lps push --overwrite --yes
+      # Fails on a known vulnerability in a pinned plugin version.
+      - run: lps plugin audit
+      # Exits 1 if anything pushed above did not land: the site now matches Git.
+      - run: lps diff
